@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="MA">
+  <defs>
+    <linearGradient id="maStroke" x1="8" y1="8" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e8613a"/>
+      <stop offset="0.5" stop-color="#c9a55c"/>
+      <stop offset="1" stop-color="#1a535c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="54" stroke="url(#maStroke)" stroke-width="1.2" stroke-dasharray="7 6" opacity="0.45"/>
+  <circle cx="60" cy="60" r="46" stroke="url(#maStroke)" stroke-width="0.8" opacity="0.3"/>
+  <path d="M30 88V32L46 56L60 40V88" stroke="url(#maStroke)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 40L74 88" stroke="url(#maStroke)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M66 68H82" stroke="url(#maStroke)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M24 46C19 60 19 74 24 88" stroke="#c9a55c" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="78" cy="50" r="2.2" fill="#e8613a" opacity="0.9"/>
+  <circle cx="86" cy="60" r="1.8" fill="#c9a55c" opacity="0.85"/>
+  <circle cx="80" cy="70" r="1.8" fill="#1a535c" opacity="0.85"/>
+  <path d="M78 50L86 60L80 70" stroke="#c9a55c" stroke-width="0.9" opacity="0.45"/>
+</svg>
